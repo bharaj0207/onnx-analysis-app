@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.python-version
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging and test output
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit and local environment
+.streamlit/secrets.toml
+.env
+.env.*
+
+# ONNX analysis and quantization artifacts
+*.temp_exposed.onnx
+*.compare.temp.onnx
+*_exposed.onnx
+temp_quant_phase1.onnx
+quantized_output/
+output/
+
+# Large local model/data artifacts
+*.onnx
+*.raw
+*.bin
+*.npy
+*.npz
+inp_list.txt
+
+# Logs and debug files
+*.log
+streamlit_debug*.txt
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
