@@ -1,0 +1,17 @@
+ Objectives
+The objectives of this dissertation are as follows:
+To develop an LLM-based hybrid agentic framework that autonomously analyzes neural network layer statistics and determines optimal quantization precision (8-bit vs. 16-bit) using distribution-aware reasoning informed by past experiences and learned patterns.
+To implement a comprehensive dynamic range analysis module that computes per-layer statistical metrics including kurtosis, outlier ratios (3-sigma and 6-sigma), IQR-to-range ratios, standard deviation, and percentile distributions to identify layers prone to quantization-induced information loss.
+To design and implement a sensitivity analysis pipeline using AIMET ONNX that validates quantization recommendations through multiple diagnostic modes: one-shot layerwise snooping, cumulative layerwise snooping, individual layerwise snooping, and binary search-based subgraph isolation.
+To establish an integrated end-to-end system that bridges statistical analysis with empirical validation, enabling automated generation of hardware-agnostic mixed-precision quantization configurations for edge deployment.
+To validate the proposed framework on representative deep learning architectures and demonstrate its effectiveness in achieving optimal accuracy-efficiency trade-offs for edge inference scenarios.
+ Scope of Work
+The scope of this dissertation encompasses the design and implementation of a complete agent-driven quantization analysis and recommendation system. The work to be carried out by the student independently includes the following key components:
+1 Dynamic Range Analysis Engine
+Development of a statistical analysis pipeline that accepts ONNX models exported from PyTorch, executes them over calibration datasets, and extracts per-layer activation statistics. The module shall compute: (a) Kurtosis to detect heavy-tailed distributions; (b) Outlier ratios at 3-sigma and 6-sigma thresholds to quantify extreme value prevalence; (c) IQR-to-range ratios to identify potential bin collapse scenarios; (d) Standard deviation and percentile distributions for comprehensive distribution characterization. Based on these metrics, the system shall generate layer-wise precision recommendations distinguishing between 8-bit (INT8/FP8) and 16-bit (FP16/BF16) quantization candidates.
+2 Agentic Decision Framework
+Construction of a hybrid LLM-based agent that interprets statistical reports, applies domain knowledge of quantization principles, and refines precision recommendations through iterative reasoning. The agent shall maintain a knowledge base of past quantization decisions and their outcomes, enabling experience-driven improvements over time.
+3 Sensitivity Analysis Pipeline
+Implementation of a comprehensive validation framework using AIMET ONNX that performs: (a) One-shot layerwise snooping for rapid initial accuracy deviation detection; (b) Cumulative layerwise snooping for sequential layer isolation with preceding-layer FP32 protection; (c) Individual layerwise snooping for single-layer subgraph analysis against golden references; (d) Binary snooping for divide-and-conquer quantization error isolation through recursive subgraph bisection with verifier-score-based termination criteria.
+4 Integration and Edge Deployment
+Development of an integrated pipeline that connects dynamic range analysis output with sensitivity analysis validation, producing a final hardware-agnostic mixed-precision quantization configuration suitable for deployment on edge inference runtimes.

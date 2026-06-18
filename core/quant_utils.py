@@ -1,10 +1,13 @@
 import os
-import copy
 import numpy as np
 import onnx
 import onnxruntime as ort
 from onnx import shape_inference
-from core.onnx_utils import calculate_statistics
+from core.dynamic_range import (
+    enforce_concat_consistency,
+    prepare_calibration_data,
+    run_dynamic_range_pipeline,
+)
 from core.pipeline import UnifiedDataLoader
 
 def _ort_to_tensor(ort_val):
@@ -47,178 +50,60 @@ except ImportError:
     
 class QuantUtils:
     @staticmethod
+    def prepare_calibration_data(model_path, output_dir, sample_count=8, seed=7, **kwargs):
+        return prepare_calibration_data(
+            model_path=model_path,
+            output_dir=output_dir,
+            sample_count=sample_count,
+            seed=seed,
+            **kwargs,
+        )
+
+    @staticmethod
+    def run_dynamic_range_pipeline(
+        model_path,
+        input_list_path,
+        kurt_thresh=20.0,
+        bin_collapse_thresh=0.015,
+        outlier_thresh=0.005,
+        outlier_3sigma_thresh=0.02,
+        batch_limit=5,
+        report_dir=None,
+        calibration_manifest=None,
+        input_shape_overrides=None,
+        max_tensors_per_pass=64,
+    ):
+        return run_dynamic_range_pipeline(
+            model_path=model_path,
+            input_list_path=input_list_path,
+            kurt_thresh=kurt_thresh,
+            bin_collapse_thresh=bin_collapse_thresh,
+            outlier_thresh=outlier_thresh,
+            outlier_3sigma_thresh=outlier_3sigma_thresh,
+            batch_limit=batch_limit,
+            report_dir=report_dir,
+            calibration_manifest=calibration_manifest,
+            input_shape_overrides=input_shape_overrides,
+            max_tensors_per_pass=max_tensors_per_pass,
+        )
+
+    @staticmethod
     def run_dynamic_range_analysis(model_path, input_list_path, kurt_thresh=20.0, bin_collapse_thresh=0.015, outlier_thresh=0.005):
         """
         Phase 1: Generates initial statistics and proposes an 8-bit vs 16-bit mixed precision config.
         """
-        model = onnx.load(model_path)
-        
-        # 1. Initialize Loader
-        sess_meta = ort.InferenceSession(model.SerializeToString(), providers=['CPUExecutionProvider'])
-        shapes, types = {}, {}
-        for meta in sess_meta.get_inputs():
-            shapes[meta.name] = meta.shape
-            types[meta.name] = meta.type
-            
-        loader = UnifiedDataLoader(input_list_path, shapes, types)
-        
-        # 2. Expose activation layers
-        tensor_to_node_map = {}
-        actual_tensor_names = set()
-        initializers = {init.name for init in model.graph.initializer}
-        
-        for node in model.graph.node:
-            for output in node.output:
-                if output:
-                    actual_tensor_names.add(output)
-                    tensor_to_node_map[output] = node
-                    
-        try:
-            model_inferred = shape_inference.infer_shapes(model)
-            type_map = {vi.name: vi.type.tensor_type.elem_type 
-                       for vi in list(model_inferred.graph.value_info) + list(model_inferred.graph.output)}
-        except:
-            type_map = {}
-
-        NON_FLOAT_OPS = {
-            'Equal', 'Less', 'Greater', 'Not', 'And', 'Or', 'Xor', 'LessOrEqual', 'GreaterOrEqual',
-            'Shape', 'Size', 'ArgMax', 'ArgMin', 'TopK', 'NonMaxSuppression', 'Multinomial', 'IsNaN', 'IsInf',
-            'Cast', 'Loop', 'If', 'Scan', 'Compress', 'OneHot', 'Unsqueeze', 'Squeeze', 'Gather', 'GatherElements', 
-            'Scatter', 'Slice', 'Reshape', 'Tile', 'Where', 'Constant', 'ConstantOfShape'
-        }
-        VALID_FLOAT_TYPES = {1, 10, 11} # float32, float16, double
-
-        existing_outputs = {o.name for o in model.graph.output}
-        tensors_to_expose = []
-        
-        for name in actual_tensor_names:
-            if name in existing_outputs or name in initializers: continue
-            if name in tensor_to_node_map and tensor_to_node_map[name].op_type in NON_FLOAT_OPS: continue
-            
-            elem_type = type_map.get(name, onnx.TensorProto.FLOAT)
-            if name in type_map and elem_type not in VALID_FLOAT_TYPES: continue
-            tensors_to_expose.append((name, elem_type))
-
-        exposed_model = copy.deepcopy(model)
-        for name, elem_type in tensors_to_expose:
-            exposed_model.graph.output.append(onnx.helper.make_tensor_value_info(name, elem_type, None))
-            
-        temp_path = "temp_quant_phase1.onnx"
-        onnx.save(exposed_model, temp_path)
-        
-        use_gpu = HAS_CUPY and 'CUDAExecutionProvider' in ort.get_available_providers()
-        providers = ['CUDAExecutionProvider', 'CPUExecutionProvider'] if use_gpu else ['CPUExecutionProvider']
-        
-        sess = ort.InferenceSession(temp_path, providers=providers)
-        if use_gpu: binding = sess.io_binding()
-        output_names = [x.name for x in sess.get_outputs()]
-        
-        agg_stats = {}
-        batch_limit = 5
-        curr_batch = 0
-        
-        for feed in loader.get_batch_generator():
-            if curr_batch >= batch_limit: break
-            if use_gpu:
-                for name, data in feed.items():
-                    binding.bind_cpu_input(name, data)
-                for out_name in output_names:
-                    binding.bind_output(out_name, 'cuda')
-                sess.run_with_iobinding(binding)
-                ort_values = binding.get_outputs()
-            else:
-                ort_values = sess.run(None, feed)
-            
-            for i, val in enumerate(ort_values):
-                name = output_names[i]
-                data = _ort_to_tensor(val)
-
-                if hasattr(data, 'ravel'): flat = data.ravel()
-                else: flat = data.flatten()
-                if flat.size == 0: continue
-                
-                xp = cp if (use_gpu and isinstance(data, cp.ndarray)) else np
-                
-                g_min, g_max = float(xp.min(flat)), float(xp.max(flat))
-                g_mean, g_std = float(xp.mean(flat)), float(xp.std(flat))
-                
-                if g_std < 1e-9:
-                    kurt, out_r, bin_c = 0.0, 0.0, 1.0
-                else:
-                    kurt = float(xp.mean(((flat - g_mean)/g_std)**4) - 3.0)
-                    outliers = xp.sum(xp.abs(flat - g_mean) > 6*g_std)
-                    out_r = float(outliers) / flat.size
-                    q25, q75 = xp.percentile(flat, [25, 75])
-                    rng = g_max - g_min
-                    bin_c = float((q75 - q25)/rng) if rng > 0 else 1.0
-
-                if name not in agg_stats: agg_stats[name] = []
-                agg_stats[name].append({
-                    "min": g_min, "max": g_max, "mean": g_mean, "std": g_std,
-                    "kurt": kurt, "outlier": out_r, "bin_collapse": bin_c
-                })
-            
-            if use_gpu:
-                binding.clear_binding_inputs()
-                binding.clear_binding_outputs()
-            curr_batch += 1
-            
-        final_stats = {}
-        initial_encodings = {}
-        
-        for name, batch_stats in agg_stats.items():
-            avg = {k: np.mean([b[k] for b in batch_stats]) for k in batch_stats[0]}
-            bw = 8
-            reason = "Safe"
-            if avg['bin_collapse'] < bin_collapse_thresh: bw, reason = 16, "Bin Collapse"
-            elif avg['kurt'] > kurt_thresh: bw, reason = 16, "High Kurtosis"
-            elif avg['outlier'] > outlier_thresh: bw, reason = 16, "Heavy Tails"
-            
-            final_stats[name] = {**avg, "proposed_bw": bw, "reason": reason}
-            
-            # Use arrays matching AIMET expected config
-            initial_encodings[name] = [{"bitwidth": bw, "dtype": "int"}]
-            
-            # Also attach 8-bit to all input nodes explicitly per legacy logic
-            model_inp_list = [{"bitwidth": 8, "max": 255.0, "min": 0.0, "offset": 0, "scale": 1.0}]
-            input_names_model = [inp.name for inp in model.graph.input]
-            for i in input_names_model:
-                initial_encodings[i] = model_inp_list
-            
-        if os.path.exists(temp_path): os.remove(temp_path)
-        
-        QuantUtils._enforce_concat_consistency(final_stats, initial_encodings, model)
-        return final_stats, initial_encodings
+        result = QuantUtils.run_dynamic_range_pipeline(
+            model_path=model_path,
+            input_list_path=input_list_path,
+            kurt_thresh=kurt_thresh,
+            bin_collapse_thresh=bin_collapse_thresh,
+            outlier_thresh=outlier_thresh,
+        )
+        return result["phase1_stats"], result["encodings"]
 
     @staticmethod
     def _enforce_concat_consistency(stats, encodings, model):
-        changed = True
-        while changed:
-            changed = False
-            for node in model.graph.node:
-                if node.op_type == "Concat":
-                    inputs_16 = False
-                    input_tensors = []
-                    for inp in node.input:
-                        input_tensors.append(inp)
-                        if inp in encodings and encodings[inp][0]['bitwidth'] == 16:
-                            inputs_16 = True
-                    
-                    out_tensor = node.output[0]
-                    if out_tensor in encodings and encodings[out_tensor][0]['bitwidth'] == 16:
-                        inputs_16 = True
-                        
-                    if inputs_16:
-                        if out_tensor in encodings and encodings[out_tensor][0]['bitwidth'] != 16:
-                            encodings[out_tensor][0]['bitwidth'] = 16
-                            if out_tensor in stats: stats[out_tensor]['proposed_bw'] = 16
-                            changed = True
-                        
-                        for inp in input_tensors:
-                            if inp in encodings and encodings[inp][0]['bitwidth'] != 16:
-                                encodings[inp][0]['bitwidth'] = 16
-                                if inp in stats: stats[inp]['proposed_bw'] = 16
-                                changed = True
+        enforce_concat_consistency(stats, encodings, model)
 
     @staticmethod
     def _apply_mixed_precision(sim, config):

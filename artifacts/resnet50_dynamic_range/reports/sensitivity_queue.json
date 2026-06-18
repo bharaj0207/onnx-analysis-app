@@ -1,0 +1,16 @@
+[
+  {
+    "tensor_name": "/layer1/layer1.1/relu/Relu_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.325957629145408
+  },
+  {
+    "tensor_name": "/layer4/layer4.1/relu/Relu_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1210538903061225
+  }
+]

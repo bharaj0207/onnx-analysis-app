@@ -1,0 +1,3796 @@
+[
+  {
+    "tensor_name": "/text_model/encoder/layers.1/layer_norm1/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/layer_norm1/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/layer_norm1/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/layer_norm2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/layer_norm2/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/layer_norm2/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.10/layer_norm1/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.10/layer_norm1/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.10/layer_norm2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.10/layer_norm2/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.11/layer_norm1/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.11/layer_norm1/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.11/layer_norm2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.11/layer_norm2/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/layer_norm1/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/layer_norm1/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/layer_norm1/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/layer_norm2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/layer_norm2/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/layer_norm2/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/layer_norm1/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/layer_norm1/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/layer_norm1/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/layer_norm2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/layer_norm2/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/layer_norm2/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/layer_norm1/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/layer_norm1/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/layer_norm1/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/layer_norm2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/layer_norm2/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/layer_norm2/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/layer_norm1/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/layer_norm1/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/layer_norm1/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/layer_norm2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/layer_norm2/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/layer_norm1/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/layer_norm1/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/layer_norm2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/layer_norm2/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/layer_norm1/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/layer_norm1/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/layer_norm2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/layer_norm2/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/layer_norm1/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/layer_norm1/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/layer_norm2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/layer_norm2/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/layer_norm1/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/layer_norm1/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/layer_norm2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/layer_norm2/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/final_layer_norm/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/final_layer_norm/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/layer_norm2/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.593385548599228
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.10/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.580536346770113
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.52993759487266
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/layer_norm2/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.504445545643305
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.386574464496542
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/layer_norm1/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.367063966100714
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.289593523359757
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.222956498780901
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.201045707539214
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.167313206274246
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.095631641086186
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.0/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.082981953111823
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/layer_norm1/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.065839738184664
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 8.002867262607522
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 7.95648507336819
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 7.939618822735706
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/layer_norm2/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 7.785820243272543
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/layer_norm2/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 7.737637939172748
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/layer_norm1/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 7.726822809897151
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/layer_norm2/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 7.611089748397595
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/layer_norm1/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 7.506412731140852
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 7.405284114177303
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/layer_norm2/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 7.262728404032103
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.8/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 7.2573275166322215
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.10/layer_norm2/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 7.138895266340455
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.10/layer_norm1/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 7.116276899380067
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 7.0703125
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 7.053385416666667
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/layer_norm1/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 7.003211506572315
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.11/layer_norm2/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 6.925022334170027
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/layer_norm1/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 6.911445298846824
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/layer_norm2/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 6.875564515132976
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/layer_norm2/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 6.8449225186200096
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/layer_norm2/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 6.837715666046832
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/layer_norm2/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 6.810046331991189
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/layer_norm1/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 6.8028377771961885
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.11/layer_norm1/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 6.7935476355849005
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/layer_norm2/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 6.762254954121639
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/layer_norm1/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 6.754737091581085
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/layer_norm1/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 6.75152552341058
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/layer_norm1/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 6.671067011891507
+  },
+  {
+    "tensor_name": "/text_model/final_layer_norm/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 6.628314070028314
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.2/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 6.507336094861197
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.7/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 6.496391024867657
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 6.269396711527917
+  },
+  {
+    "tensor_name": "/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.0/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.0/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.0/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.0/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.0/mlp/fc2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.0/mlp/fc2/MatMul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.0/mlp/fc2/MatMul_output_0_output_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.0/mlp/fc2/MatMul_output_0_output_quantized_cast_output",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/layer_norm2/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.10/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.10/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.10/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.10/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.10/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.10/layer_norm2/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.11/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.11/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.11/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/layer_norm2/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/layer_norm2/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/layer_norm2/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/layer_norm2/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/layer_norm2/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/layer_norm2/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/layer_norm2/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/layer_norm2/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/text_model/final_layer_norm/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.1/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.1/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.2/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.2/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.3/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.3/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.4/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.4/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.5/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.5/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.6/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.6/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.7/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.7/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.8/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.8/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/layer_norm1/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 6.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.5/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 5.9968105962641705
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.3/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 5.985019222528187
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.4/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 5.982029129351057
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.11/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 5.93246246440273
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.6/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 5.9308230430230795
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.10/layer_norm1/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 5.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.10/layer_norm2/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 5.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.11/layer_norm1/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 5.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.11/layer_norm2/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 5.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/layer_norm1/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 5.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/layer_norm2/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 5.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/layer_norm1/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 5.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/layer_norm2/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 5.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/layer_norm1/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 5.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/layer_norm2/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 5.597402597402597
+  },
+  {
+    "tensor_name": "/text_model/final_layer_norm/ReduceMean_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 5.472143197988535
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.11/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 5.408606185331667
+  },
+  {
+    "tensor_name": "/text_model/final_layer_norm/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 5.404728389892531
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.11/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 5.363079663133781
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.11/layer_norm2/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 5.353568526822748
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.10/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 5.304829545454545
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.10/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 5.241247728190336
+  },
+  {
+    "tensor_name": "/vision_model/pre_layrnorm/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 5.2213136591070715
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.11/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers, 3-Sigma Outliers",
+    "decision_score": 5.063146814123376
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.11/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers, 3-Sigma Outliers",
+    "decision_score": 5.060293222402597
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.5/layer_norm1/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.7195781707763675
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.5/layer_norm1/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.719450378417969
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.5/layer_norm2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.715268516540528
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.5/layer_norm2/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.7088981628417965
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 4.671406480821447
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/self_attn/Reshape_6_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers, 3-Sigma Outliers",
+    "decision_score": 4.665754184920169
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/self_attn/MatMul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers, 3-Sigma Outliers",
+    "decision_score": 4.66575399756804
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/self_attn/Reshape_7_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers, 3-Sigma Outliers",
+    "decision_score": 4.665753994185305
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/self_attn/Transpose_4_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis, 6-Sigma Outliers, 3-Sigma Outliers",
+    "decision_score": 4.665753902200609
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.4/layer_norm2/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.654356384277344
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.4/layer_norm2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.653689002990722
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.6/layer_norm1/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.595576477050781
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 4.582910832341962
+  },
+  {
+    "tensor_name": "/Pow_2_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 4.567353040915245
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.6/layer_norm1/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.549827194213867
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.5/layer_norm2/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.442873859405518
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.0/mlp/fc1/MatMul_output_0_output_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 4.370169050715215
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.0/mlp/fc1/MatMul_output_0_output_quantized_cast_output",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 4.370169050715215
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.0/mlp/fc1/MatMul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 4.37016899358971
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.5/layer_norm1/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.364386558532715
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.0/mlp/activation_fn/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 4.347859811367432
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.0/mlp/fc1/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 4.3478598025393564
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.4/layer_norm2/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.303343009948731
+  },
+  {
+    "tensor_name": "/text_model/embeddings/position_embedding/Gather_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 4.275
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 4.275
+  },
+  {
+    "tensor_name": "/text_model/embeddings/position_embedding/Gather_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 4.2749999660955975
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.6/layer_norm1/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.219329833984375
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.1/self_attn/Softmax_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, High Kurtosis",
+    "decision_score": 4.197811424057827
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.4/layer_norm1/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.1929010391235355
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.4/layer_norm1/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.174554347991943
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/layer_norm2/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.15625
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/layer_norm2/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.114583333333334
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.8/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.098958333333333
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.8/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.078125
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.076755275974026
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.076755275974026
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.055194805194805
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.7/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 3-Sigma Outliers",
+    "decision_score": 4.051703892083582
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/layer_norm2/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.046875
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.04296875
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.04296875
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.038707386363637
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.037439123376624
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.018415178571429
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.7/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 3-Sigma Outliers",
+    "decision_score": 4.015815671284994
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.01080560064935
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/layer_norm2/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.005208333333333
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.00192775974026
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers",
+    "decision_score": 4.000659496753247
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/mlp/activation_fn/Sigmoid_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers, 3-Sigma Outliers",
+    "decision_score": 3.9014740943908692
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers, 3-Sigma Outliers",
+    "decision_score": 3.880444081624349
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 6-Sigma Outliers, 3-Sigma Outliers",
+    "decision_score": 3.8141310909584503
+  },
+  {
+    "tensor_name": "/vision_model/embeddings/Expand_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "Bin Collapse, 3-Sigma Outliers",
+    "decision_score": 3.7483879864266942
+  },
+  {
+    "tensor_name": "/Abs_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/Transpose_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/Flatten_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/Gather_7_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/Reshape_3_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/Reshape_3_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.0/layer_norm2/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/layer_norm1/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/layer_norm1/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/layer_norm1/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/layer_norm2/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/layer_norm2/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/layer_norm2/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/mlp/fc2/MatMul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/mlp/fc2/MatMul_output_0_output_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/mlp/fc2/MatMul_output_0_output_quantized_cast_output",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/layer_norm1/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/layer_norm1/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/layer_norm1/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/layer_norm1/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/layer_norm1/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/layer_norm1/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/layer_norm1/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/layer_norm1/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/layer_norm1/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/layer_norm1/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/layer_norm1/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/layer_norm1/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/layer_norm1/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/layer_norm1/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/layer_norm1/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/mlp/fc2/MatMul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/mlp/fc2/MatMul_output_0_output_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/mlp/fc2/MatMul_output_0_output_quantized_cast_output",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/final_layer_norm/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/text_model/final_layer_norm/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/layer_norm2/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/layer_norm1/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/layer_norm1/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/layer_norm1/Div_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/layer_norm1/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/layer_norm2/Div_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/self_attn/out_proj/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.2/layer_norm2/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.2/layer_norm2/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.2/layer_norm2/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.3/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.3/layer_norm2/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.3/layer_norm2/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.3/layer_norm2/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.4/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.4/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.4/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.4/layer_norm2/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.4/layer_norm2/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.4/layer_norm2/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.4/layer_norm2/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.5/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.5/layer_norm2/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.5/layer_norm2/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.5/layer_norm2/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.6/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.6/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.7/mlp/fc2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.7/self_attn/out_proj/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.8/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.8/mlp/fc2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.8/self_attn/out_proj/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/layer_norm2/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/mlp/fc2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/mlp/fc2/MatMul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/mlp/fc2/MatMul_output_0_output_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/mlp/fc2/MatMul_output_0_output_quantized_cast_output",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/vision_model/post_layernorm/Pow_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/visual_projection/MatMul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/visual_projection/MatMul_output_0_output_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/visual_projection/MatMul_output_0_output_quantized_cast_output",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "image_embeds",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 3.0
+  },
+  {
+    "tensor_name": "/Abs_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.9712602615356447
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/self_attn/out_proj/MatMul_output_0_output_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.818672129918773
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/layer_norm1/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.8154076959374867
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/layer_norm1/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.815196418762207
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.5/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 3-Sigma Outliers",
+    "decision_score": 2.804305469367579
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.5/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 3-Sigma Outliers",
+    "decision_score": 2.7916168848673504
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/layer_norm1/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.7772254943847656
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.5/layer_norm2/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.7499691009521485
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/layer_norm2/Div_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.74239559173584
+  },
+  {
+    "tensor_name": "/text_model/final_layer_norm/Div_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.7199228286743162
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/mlp/activation_fn/Sigmoid_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "6-Sigma Outliers, 3-Sigma Outliers",
+    "decision_score": 2.6790364583333335
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/layer_norm1/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.6541301727294924
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/layer_norm1/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.6425349209499176
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/layer_norm1/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.640948486328125
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/self_attn/out_proj/MatMul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.5453207015991213
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/self_attn/Reshape_7_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 3-Sigma Outliers",
+    "decision_score": 2.532088172769249
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.6/mlp/fc2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.526720428466797
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.5/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.4545360565185548
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/layer_norm1/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.4223044385173305
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/layer_norm1/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.417234420776367
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/layer_norm1/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.398198699951172
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/self_attn/out_proj/MatMul_output_0_output_quantized_cast_output",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.375140571594238
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.7/self_attn/out_proj/MatMul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.3402238845825196
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.7/self_attn/out_proj/MatMul_output_0_output_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.3326090519658043
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/layer_norm1/Div_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.322126770019531
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.3/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 3-Sigma Outliers",
+    "decision_score": 2.313482018775942
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.3/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 3-Sigma Outliers",
+    "decision_score": 2.2972317377726235
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/self_attn/out_proj/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 3-Sigma Outliers",
+    "decision_score": 2.285486666361491
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.4/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 3-Sigma Outliers",
+    "decision_score": 2.2806646982828775
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.7/self_attn/out_proj/MatMul_output_0_output_quantized_cast_output",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.2672101974487306
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.4/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 3-Sigma Outliers",
+    "decision_score": 2.2631603264627786
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/self_attn/out_proj/MatMul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 3-Sigma Outliers",
+    "decision_score": 2.2561358769734703
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/self_attn/out_proj/MatMul_output_0_output_quantized_cast_output",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 3-Sigma Outliers",
+    "decision_score": 2.2561358769734703
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/self_attn/out_proj/MatMul_output_0_output_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis, 3-Sigma Outliers",
+    "decision_score": 2.256135797933127
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/self_attn/out_proj/MatMul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.2521526336669924
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/self_attn/out_proj/MatMul_output_0_output_quantized_cast_output",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.2514596939086915
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/self_attn/out_proj/MatMul_output_0_output_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.217566788587272
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.6/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.1778915405273436
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.11/mlp/fc2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.127945899963379
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.3/layer_norm2/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.062240791320801
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.1/self_attn/out_proj/MatMul_output_0_output_quantized_cast_output",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.0541217803955076
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.1/self_attn/out_proj/MatMul_output_0_output_quantized",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.054121747622202
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.1/self_attn/out_proj/MatMul_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "High Kurtosis",
+    "decision_score": 2.0539775848388673
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/layer_norm1/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 2.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/layer_norm1/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 2.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/layer_norm2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 2.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/layer_norm2/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 2.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/layer_norm2/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 2.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/layer_norm1/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 2.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/layer_norm1/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 2.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/layer_norm1/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 2.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/layer_norm2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 2.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/layer_norm2/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "high",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 2.0
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.3/Add_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.9494756698608398
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.8/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.937179946899414
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.5/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.8771291732788087
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/layer_norm1/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.8552072525024415
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/layer_norm1/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.8406227111816407
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/layer_norm1/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.819787065185134
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.6/self_attn/out_proj/Add_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.7965829849243165
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.7/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.7396099090576171
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/layer_norm1/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.7262897491455078
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/layer_norm1/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.7246079179613905
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/layer_norm1/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.7223451614379883
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/layer_norm2/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.6181394577026367
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/layer_norm2/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.588140106201172
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/layer_norm2/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.5801074621596785
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.7/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.5457988739013673
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/layer_norm1/Div_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.5248929977416992
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/layer_norm2/Div_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.5011953353881835
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.11/mlp/fc2/Add_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.4583547592163086
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.6/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.420125675201416
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.3/layer_norm1/Sub_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.3541928291320802
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/self_attn/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.3494318181818181
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/self_attn/Reshape_2_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.3494318181818181
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/self_attn/Reshape_3_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.3494318181818181
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/self_attn/Transpose_2_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.3494318181818181
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/self_attn/q_proj/Add_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.3494318181818181
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.1/self_attn/Reshape_7_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.3385416666666667
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.8/mlp/activation_fn/Sigmoid_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.3203125
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.1/self_attn/MatMul_1_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.31640625
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.1/self_attn/Reshape_6_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.31640625
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.1/self_attn/Reshape_7_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.31640625
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.1/self_attn/Transpose_4_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.3151041666666667
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.1/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.3037109375
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.0/layer_norm1/Add_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.2987012987012987
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.0/layer_norm1/ReduceMean_1_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.2987012987012987
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.0/layer_norm1/Sqrt_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.2987012987012987
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.1/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.2955729166666667
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.2/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.2884890556335449
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/self_attn/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.2733360389610389
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/self_attn/Reshape_2_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.2733360389610389
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/self_attn/Reshape_3_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.2733360389610389
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/self_attn/Transpose_2_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.2733360389610389
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/self_attn/q_proj/Add_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.2733360389610389
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/self_attn/Reshape_2_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.2643229166666667
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/self_attn/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.25390625
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/mlp/activation_fn/Sigmoid_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.251458502435065
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/self_attn/Reshape_3_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.2473958333333333
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/self_attn/Transpose_2_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.2473958333333333
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/self_attn/q_proj/Add_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.2473958333333333
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/layer_norm2/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.2197138786315918
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.0/mlp/activation_fn/Sigmoid_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.189947747564935
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.6/mlp/activation_fn/Sigmoid_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1829723011363635
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/mlp/activation_fn/Sigmoid_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1772651176948052
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.5/mlp/activation_fn/Sigmoid_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.162997159090909
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/self_attn/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1604606331168832
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/self_attn/Reshape_2_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1604606331168832
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/self_attn/Reshape_3_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1604606331168832
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/self_attn/Transpose_2_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1604606331168832
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/self_attn/q_proj/Add_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1604606331168832
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/layer_norm2/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.1539635244143962
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.10/mlp/activation_fn/Sigmoid_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1506315949675323
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.1/self_attn/MatMul_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1466666666666667
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.4/mlp/activation_fn/Sigmoid_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1430220170454546
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/mlp/fc2/MatMul_output_0_output_quantized",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.1391651154081348
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/mlp/fc2/MatMul_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.139164924621582
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/mlp/fc2/MatMul_output_0_output_quantized_cast_output",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.1373678207397462
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/mlp/activation_fn/Sigmoid_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1354124391233766
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.9/mlp/activation_fn/Sigmoid_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.13477830762987
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/layer_norm2/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.1345458984375
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.7/mlp/activation_fn/Sigmoid_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1268516639610389
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.8/mlp/activation_fn/Sigmoid_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1239980722402598
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/self_attn/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1197916666666667
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/self_attn/Reshape_2_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1197916666666667
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/self_attn/Transpose_2_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1197916666666667
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/self_attn/Reshape_3_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1171875
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/self_attn/q_proj/Add_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1171875
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/layer_norm1/Div_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.1128221511840821
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/self_attn/v_proj/MatMul_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1106770833333333
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/self_attn/v_proj/MatMul_output_0_output_quantized",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1106770833333333
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/self_attn/v_proj/MatMul_output_0_output_quantized_cast_output",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.1106770833333333
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/self_attn/Reshape_1_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0950520833333333
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/self_attn/Reshape_5_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0950520833333333
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/self_attn/Transpose_1_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0950520833333333
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.0/self_attn/v_proj/Add_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0950520833333333
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.3/self_attn/Reshape_6_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0872395833333333
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.3/self_attn/MatMul_1_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0859375
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.3/self_attn/Reshape_7_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0859375
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.3/self_attn/Transpose_4_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0794270833333333
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.3/self_attn/Reshape_7_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0768229166666667
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/layer_norm1/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.0707350727203837
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/self_attn/Transpose_3_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0625
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/self_attn/k_proj/MatMul_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0625
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/self_attn/Reshape_4_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0598958333333333
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/layer_norm2/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.0590328216552733
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/self_attn/MatMul_1_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0564630681818181
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/self_attn/Reshape_10_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0564630681818181
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/self_attn/Reshape_11_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0564630681818181
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/self_attn/Transpose_4_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0564630681818181
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/layer_norm1/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.0554959297180175
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.2/mlp/activation_fn/Mul_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0524088541666667
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/self_attn/k_proj/Add_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0520833333333333
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/self_attn/k_proj/MatMul_output_0_output_quantized",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0520833333333333
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/self_attn/Reshape_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.05078125
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.2/layer_norm2/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.0499398543431848
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/self_attn/Transpose_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0494791666666665
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.6/layer_norm2/Add_1_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.047285270690918
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.6/layer_norm2/Add_1_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.046084453449554
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.2/mlp/activation_fn/Mul_1_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0458984375
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.9/layer_norm1/Mul_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.0407212257385254
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.1/self_attn/Reshape_11_output_0_quantized",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0387073863636365
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.10/self_attn/k_proj/MatMul_output_0_output_quantized_cast_output",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0377604166666667
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/self_attn/q_proj/MatMul_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0361708603896105
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/self_attn/q_proj/MatMul_output_0_output_quantized",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0361708603896105
+  },
+  {
+    "tensor_name": "/text_model/encoder/layers.3/self_attn/q_proj/MatMul_output_0_output_quantized_cast_output",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "3-Sigma Outliers",
+    "decision_score": 1.0361708603896105
+  },
+  {
+    "tensor_name": "/text_projection/MatMul_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.0223169326782227
+  },
+  {
+    "tensor_name": "text_embeds",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.0223169326782227
+  },
+  {
+    "tensor_name": "/vision_model/encoder/layers.6/self_attn/out_proj/MatMul_output_0_output_quantized_cast_output",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "High Kurtosis",
+    "decision_score": 1.0147695541381836
+  },
+  {
+    "tensor_name": "/vision_model/embeddings/Concat_2_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "Safe, Concat Consistency",
+    "decision_score": 0.0
+  },
+  {
+    "tensor_name": "/vision_model/embeddings/Transpose_output_0",
+    "bitwidth": 16,
+    "priority": "medium",
+    "reason": "Safe, Concat Consistency",
+    "decision_score": 0.0
+  }
+]

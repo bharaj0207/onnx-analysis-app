@@ -22,7 +22,7 @@ with col1:
 
 with col2:
     st.header("🔬 Quant Lab")
-    st.markdown("Analyze kurtosis/outliers, simulate mixed precision (AIMET), and measure sensitivity.")
+    st.markdown("Run dynamic range analysis, review agentic 8-bit/16-bit recommendations, inspect sensitivity queues, and execute AIMET QDQ validation.")
     if st.button("Launch Quant Lab", use_container_width=True, type="primary"):
         st.switch_page("pages/2_🔬_Quant_Lab.py")
         

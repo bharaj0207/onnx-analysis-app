@@ -45,6 +45,35 @@ class UnifiedDataLoader:
         with open(self.input_list_path, 'r') as f:
             return [line.strip() for line in f if line.strip()]
 
+    @staticmethod
+    def _numpy_dtype_from_ort_type(dtype):
+        dtype_str = str(dtype).lower()
+        if "float16" in dtype_str:
+            return np.float16
+        if "double" in dtype_str or "float64" in dtype_str:
+            return np.float64
+        if "float" in dtype_str:
+            return np.float32
+        if "int64" in dtype_str:
+            return np.int64
+        if "int32" in dtype_str:
+            return np.int32
+        if "int16" in dtype_str:
+            return np.int16
+        if "int8" in dtype_str:
+            return np.int8
+        if "uint64" in dtype_str:
+            return np.uint64
+        if "uint32" in dtype_str:
+            return np.uint32
+        if "uint16" in dtype_str:
+            return np.uint16
+        if "uint8" in dtype_str:
+            return np.uint8
+        if "bool" in dtype_str:
+            return np.bool_
+        return np.float32
+
     def _read_single_file(self, args):
         file_path, shape, dtype = args
         if not os.path.exists(file_path): return None
@@ -55,17 +84,19 @@ class UnifiedDataLoader:
             reshape_shape = [safe_shape[0], safe_shape[2], safe_shape[3], safe_shape[1]]
 
         fsize = os.path.getsize(file_path)
-        num_el = np.prod(safe_shape)
-        is_float = 'float' in str(dtype)
+        num_el = int(np.prod(safe_shape))
+        target_dtype = np.dtype(self._numpy_dtype_from_ort_type(dtype))
+        is_float = np.issubdtype(target_dtype, np.floating)
         
-        if fsize == num_el * 4:
-            data = np.fromfile(file_path, dtype=np.float32)
-        elif fsize == num_el * 1:
+        if fsize == num_el * target_dtype.itemsize:
+            data = np.fromfile(file_path, dtype=target_dtype)
+        elif is_float and fsize == num_el * np.dtype(np.float32).itemsize:
+            data = np.fromfile(file_path, dtype=np.float32).astype(target_dtype, copy=False)
+        elif fsize == num_el * np.dtype(np.uint8).itemsize:
             data = np.fromfile(file_path, dtype=np.uint8)
-            if is_float: data = data.astype(np.float32)
+            if is_float: data = data.astype(target_dtype)
         else:
-            np_dtype = np.float32 if is_float else np.uint8
-            data = np.fromfile(file_path, dtype=np_dtype)
+            data = np.fromfile(file_path, dtype=target_dtype)
 
         try:
             if reshape_shape: data = data.reshape(reshape_shape).transpose(0, 3, 1, 2)

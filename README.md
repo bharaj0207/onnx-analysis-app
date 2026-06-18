@@ -6,6 +6,7 @@ The app has two primary tools:
 
 - ONNX Parameter Analysis: single-model statistics and two-model comparison for weights and activations.
 - Quant Lab: dynamic range analysis, editable 8-bit/16-bit layer assignments, topology visualization, AIMET PTQ execution, and QDQ sensitivity reporting.
+- Quant Lab now surfaces the full dynamic-range and agentic pipeline in the UI, including report loading, calibration provenance, percentile checkpoints, sensitivity queues, and post-QDQ agent feedback.
 
 For implementation-level details, see [DEVELOPER_README.md](DEVELOPER_README.md).
 
@@ -59,6 +60,12 @@ Typical use cases include:
 
 - Runs dynamic range analysis on model activations.
 - Proposes INT8 or INT16 per tensor using configurable thresholds.
+- Refines the first-pass proposal with an agentic decision framework that combines statistics, graph role tags, sensitivity feedback, and a local knowledge base of prior outcomes.
+- Prepares deterministic raw calibration data from ONNX input metadata for dry-run validation, with explicit overrides for symbolic or dynamic input dimensions.
+- Emits JSON/CSV decision reports for downstream agent review and sensitivity analysis.
+- Loads existing `dynamic_range_report.json` artifacts back into the UI for review without rerunning the model.
+- Shows calibration provenance, thresholds, layer percentiles, risk charts, report downloads, and the sensitivity-analysis queue.
+- Provides sensitivity handoff views for one-shot layerwise, cumulative layerwise, individual layerwise, and binary subgraph isolation workflows.
 - Enforces consistency for Concat-related tensor bitwidths.
 - Displays a Cytoscape topology DAG with precision status.
 - Lets users edit bitwidth assignments in a Streamlit data editor.
@@ -74,6 +81,8 @@ Typical use cases include:
 |   |-- 1_*_ONNX_Parameter_Analysis.py
 |   `-- 2_*_Quant_Lab.py
 |-- core/
+|   |-- agentic_decision.py
+|   |-- dynamic_range.py
 |   |-- log_utils.py
 |   |-- onnx_utils.py
 |   |-- pipeline.py
@@ -84,6 +93,8 @@ Typical use cases include:
 |-- requirements.txt
 |-- Dockerfile
 |-- DEVELOPER_README.md
+|-- additional_instructions.md
+|-- tests/
 `-- README.md
 ```
 
@@ -94,6 +105,8 @@ Key modules:
 - `pages/2_*_Quant_Lab.py`: UI for mixed-precision analysis, editing, DAG review, PTQ execution, and sensitivity results.
 - `workflow/graph.py`: LangGraph workflows for single-model analysis and two-model comparison.
 - `workflow/quant_graph.py`: LangGraph workflows for Quant Lab setup and execution.
+- `core/dynamic_range.py`: Calibration data preparation, per-layer activation statistics, bitwidth decisions, and downstream report generation.
+- `core/agentic_decision.py`: Hybrid agentic precision recommender that turns reports into final 8-bit/16-bit decisions with rationale, confidence, review priority, and experience-memory updates.
 - `core/pipeline.py`: ONNX Runtime execution, raw input loading, activation tracing, and output comparison.
 - `core/onnx_utils.py`: ONNX weight extraction and statistical/error metric helpers.
 - `core/quant_utils.py`: AIMET integration, dynamic range heuristics, graph JSON extraction, and QDQ sensitivity.
@@ -198,7 +211,7 @@ For multi-input models, each line contains one path per model input in ONNX inpu
 /data/sample_001_input0.raw /data/sample_001_input1.raw
 ```
 
-The loader reads binary files with `numpy.fromfile`, infers expected shapes and dtypes from ONNX Runtime input metadata, and reshapes the data to the model input shape. It has special handling for raw Y/UV image naming patterns that need NHWC-to-NCHW conversion.
+The loader reads binary files with `numpy.fromfile`, preserves ONNX Runtime input dtypes, infers expected shapes from model metadata or calibration manifests, and reshapes the data to the model input shape. It has special handling for raw Y/UV image naming patterns that need NHWC-to-NCHW conversion.
 
 Important input rules:
 
@@ -254,26 +267,56 @@ Start from the home page and select `Launch Quant Lab`.
    - `Kurtosis Ratio`
    - `Bin Collapse Threshold`
    - `Outlier Ratio`
-4. Click `1. Run Dynamic Range Analysis`.
+   - `3-Sigma Outlier Ratio`
+4. Open `Runtime Controls` to adjust calibration batch count or tensors exposed per pass when debugging large graphs.
+5. Click `1. Run Dynamic Range Analysis`.
 
-The app runs calibration batches, computes activation statistics, proposes bitwidths, extracts graph topology, and stores the initial encodings in Streamlit session state.
+The app runs calibration batches, computes activation statistics, applies the agentic decision framework, extracts graph topology, and stores the initial encodings in Streamlit session state.
+It also writes downstream-ready reports beside the model under `dynamic_range_reports/`.
+
+To review a previously generated run, use `Load Existing Reports` in the sidebar and point it at a `dynamic_range_report.json`, such as:
+
+```text
+artifacts/resnet50_dynamic_range/reports/dynamic_range_report.json
+```
+
+The UI reconstructs the layer table, report paths, agentic decision panel, and topology DAG when the report references a model path that exists on the current machine.
 
 ### Phase 2: Review and Override
 
-Use the `Interactive Precision Editor & DAG` tab.
+Use the `Precision Editor & DAG` tab.
 
 - Edit the `Bitwidth` column to choose 8 or 16.
-- Review the heuristic reason for each layer.
+- Review the heuristic reason plus the agent risk, confidence, action, and rationale for each layer.
 - Inspect the topology DAG for graph context.
 - The table is the source of truth for the AIMET execution path.
 
+Use the `Dynamic Range Metrics` tab to inspect:
+
+- Summary counts for INT8/FP8, FP16/BF16, high-priority layers, agent promotions, and queued sensitivity layers.
+- Thresholds used for kurtosis, IQR-to-range, 3-sigma outliers, and 6-sigma outliers.
+- Calibration input metadata, including resolved dynamic dimensions and input dtypes.
+- Per-layer standard deviation, min/max range, kurtosis, outlier ratios, IQR-to-range ratio, and percentile checkpoints.
+- Filtered tables and charts for quickly finding high-risk tensors.
+
+Use the `Sensitivity Queue` tab to inspect the handoff queue generated by the dynamic range and agentic analysis. The UI exposes the dissertation diagnostic modes:
+
+- `One-shot layerwise snooping`: rapid first-pass drift triage.
+- `Cumulative layerwise snooping`: sequential isolation with preceding layers protected.
+- `Individual layerwise snooping`: focused validation of one high-risk tensor.
+- `Binary subgraph isolation`: queue splitting for divide-and-conquer error localization.
+
+Use the `Agentic Decisions` tab to inspect the full review queue and every agent recommendation. The agent is deterministic by default, so results are reproducible without an external LLM key while still preserving the same report-driven reasoning structure needed for future LLM integration.
+
 ### Phase 3: AIMET PTQ and Sensitivity
 
-1. Click `2. Execute AIMET PTQ -> QDQ`.
-2. Quant Lab applies the approved encodings to AIMET.
-3. AIMET computes encodings and exports a QDQ model.
-4. The app compares FP32 and QDQ outputs.
-5. Review results in `Sensitivity Results (Output)`.
+1. Select the desired sensitivity diagnostic mode in the sidebar.
+2. Click `2. Execute AIMET PTQ -> QDQ`.
+3. Quant Lab applies the approved encodings to AIMET.
+4. AIMET computes encodings and exports a QDQ model.
+5. The app compares FP32 and QDQ outputs.
+6. Review results in `QDQ Sensitivity Results`.
+7. Revisit `Agentic Decisions` to see the post-QDQ validation report when sensitivity metrics are available.
 
 The QDQ model is written next to the source model under:
 
@@ -291,8 +334,15 @@ quantized_output/qdq_model.onnx
 - `median`: Middle value of the flattened tensor.
 - `sparsity`: Percentage of values close to zero.
 - `kurtosis`: Excess kurtosis. High values indicate heavy-tailed distributions.
-- `outlier_ratio`: Fraction of values outside six standard deviations from the mean.
-- `bin_collapse`: Interquartile range divided by full value range. Very small values suggest that most values are compressed into a narrow part of the range.
+- `outlier_3sigma_ratio`: Fraction of values outside three standard deviations from the mean.
+- `outlier_6sigma_ratio`: Fraction of values outside six standard deviations from the mean.
+- `iqr_to_range_ratio` / `bin_collapse`: Interquartile range divided by full value range. Very small values suggest that most values are compressed into a narrow part of the range.
+- `percentiles`: P0.1, P1, P5, P25, P50, P75, P95, P99, and P99.9 distribution checkpoints.
+- `proposed_bw`: Recommended activation bitwidth, either 8 or 16.
+- `sensitivity_priority`: Low, medium, or high priority hint for sensitivity validation.
+- `agentic_recommended_bw`: Final bitwidth after the agentic framework combines statistical, graph-aware, empirical, and experience-memory evidence.
+- `agentic_risk_score`: Composite risk score used to prioritize higher-precision candidates.
+- `agentic_confidence`: Confidence score for the recommendation.
 
 ### Error Metrics
 
@@ -309,9 +359,15 @@ The app may create temporary or generated artifacts during analysis:
 - `*_exposed.onnx`
 - `temp_quant_phase1.onnx`
 - `quantized_output/qdq_model.onnx`
+- `dynamic_range_reports/dynamic_range_report.json`
+- `dynamic_range_reports/agentic_decision_report.json`
+- `dynamic_range_reports/agentic_sensitivity_decision_report.json`
+- `dynamic_range_reports/agentic_decision_kb.json`
+- `dynamic_range_reports/bitwidth_decisions.csv`
+- `dynamic_range_reports/sensitivity_queue.json`
 - Streamlit and Python cache directories
 
-These are ignored by Git through the project `.gitignore`.
+Large local model/data outputs such as `.onnx`, `.raw`, and `inp_list.txt` are ignored by Git through the project `.gitignore`. JSON/CSV reports can be checked in intentionally as lightweight examples or regression artifacts.
 
 ## Troubleshooting
 
@@ -402,7 +458,7 @@ fix: handle missing input batches
 ## Current Limitations
 
 - Quant Lab PTQ depends on AIMET and a compatible CUDA/Python stack.
-- The DAG click interaction is visual; persist precision decisions through the Streamlit table before executing PTQ.
+- Persist precision decisions through the Streamlit table before executing PTQ; the DAG reflects the current table/session encodings.
 - Raw input loading assumes binary tensors compatible with ONNX input metadata.
 - Very large graphs can be expensive to expose fully for activation tracing.
 
